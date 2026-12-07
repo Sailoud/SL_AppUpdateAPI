@@ -1,7 +1,8 @@
-【版本名】4.6.2【版本名】
+【版本名】4.6.3【版本名】
 【版本】99【版本】
 【内容】
-1. 修复多项安全问题
-2. 修复圈子滑动问题
+1. 优化UX交互
+2. 升级小程序引擎基线版本
+3. 提升稳定性
 【内容】
-【链接】https://dl.vikacg.cc/android/main/native_1105.apk【链接】
+【链接】https://dl.vikacg.cc/android/main/native_1106.apk【链接】
