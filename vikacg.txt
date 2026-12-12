@@ -1,8 +1,6 @@
 【版本名】4.6.3【版本名】
 【版本】99【版本】
 【内容】
-1. 优化UX交互
-2. 升级小程序引擎基线版本
-3. 提升稳定性
+1. Fix some bugs and improve the user experience.
 【内容】
-【链接】https://dl.vikacg.cc/android/main/native_1107.apk【链接】
+【链接】https://dl.vikacg.work/android/main/native_1108.apk【链接】
