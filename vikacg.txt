@@ -1,6 +1,8 @@
-【版本名】4.6.5【版本名】
+【版本名】4.6.6【版本名】
 【版本】99【版本】
 【内容】
-1. Fix some bugs and improve the user experience.
+1. 升级小程序引擎基线版本
+2. 特性速览页面开启啦！
+3. 修复了一些已知问题
 【内容】
-【链接】https://dl.vikacg.work/android/main/native_1112.apk【链接】
+【链接】https://dl.vikacg.work/android/main/native_1113.apk【链接】
